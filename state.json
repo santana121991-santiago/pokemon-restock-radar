@@ -5,7 +5,7 @@
     "url": "https://www.pokemoncenter.com/category/trading-card-game",
     "available": false,
     "contentHash": "13b8cef14a73f543161c69248868036864bc9094c30ba3ed9e5526d7dc6bd8ca",
-    "checkedAt": 1798065014891
+    "checkedAt": 1798080844361
   },
   "586a7ad3f16ac5fc": {
     "name": "Pitch Black products",
@@ -13,7 +13,7 @@
     "url": "https://www.target.com/s?searchTerm=pokemon+pitch+black",
     "available": false,
     "contentHash": "ed2a292c4ef32b6a9560a26fbd3a4670b3ee5f24c38c0d0c318d2c57d9e8b696",
-    "checkedAt": 1798065014891
+    "checkedAt": 1798080844361
   },
   "548cecfe462d75bb": {
     "name": "Perfect Order products",
@@ -21,41 +21,41 @@
     "url": "https://www.target.com/s?searchTerm=pokemon+perfect+order",
     "available": false,
     "contentHash": "93d5948da467668ae67a4d4c2806c071b57748efaf9224fa6e504e6222d8ad4c",
-    "checkedAt": 1798065014891
+    "checkedAt": 1798080844361
   },
   "e2cd192cc54e381f": {
     "name": "Chaos Rising products",
     "store": "Walmart",
     "url": "https://www.walmart.com/search?q=pokemon+chaos+rising",
     "available": false,
-    "contentHash": "9810b5c4dff70c2a0711ab864dc98dad1e4626302a36c0755d35cd5ced3ff501",
-    "checkedAt": 1798065014891
+    "contentHash": "f490acbc14117885b4e6babbf48794caa575c6bb7d1f0f92df121ad8f0d541e0",
+    "checkedAt": 1798080844361
   },
   "8d0ff369f18aa810": {
     "name": "Poké Pad products",
     "store": "Walmart",
     "url": "https://www.walmart.com/search?q=pokemon+poke+pad+cards",
     "available": false,
-    "contentHash": "715e82835136a8ca2acaf11e9dd23da155e2c957c606451383e3656b26e5f1b8",
-    "checkedAt": 1798065014891
+    "contentHash": "5470ec05f275a10f5fa992ee8df14c3bcaef5b68dffba581e97070f73f42e47d",
+    "checkedAt": 1798080844361
   },
   "8bf0cc6de457f5f9": {
     "name": "Ascended Heroes products",
     "store": "Best Buy",
     "url": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+ascended+heroes",
     "available": false,
-    "contentHash": "32ae70a66b1efa2e7f02441bb2b47f279f380c3f673508055870455495ed788b",
-    "checkedAt": 1798065014891,
+    "contentHash": "4fa680d49a505fcd4073341509c85acb6ced02f7538f1aa24c08ca2748063e12",
+    "checkedAt": 1798080844361,
     "lastAlertAt": 1794353386036
   },
   "1b6d4f597cf69039": {
     "name": "Surging Sparks products",
     "store": "Best Buy",
     "url": "https://www.bestbuy.com/site/searchpage.jsp?st=pokemon+surging+sparks",
-    "available": false,
-    "contentHash": "f962d244939ef70f8a35ed035ba91f2041c221c91488c5bde412f11868dca967",
-    "checkedAt": 1798065014891,
-    "lastAlertAt": 1797913139076
+    "available": true,
+    "contentHash": "cb71fdd72d6f02b2456e9d6cdadbe78ae0ff3216a0816b451f24987de492b36d",
+    "checkedAt": 1798080844361,
+    "lastAlertAt": 1798080844361
   },
   "f42875a16b2ba923": {
     "name": "Pitch Black Pokémon Center ETB",
@@ -70,15 +70,15 @@
     "store": "GameStop",
     "url": "https://www.gamestop.com/search/?q=pokemon+phantasmal+flames",
     "available": false,
-    "contentHash": "16a567927e3bab4d54e365c7f72c55be36fc8d77d8a22632ff1fadf80dd4658f",
-    "checkedAt": 1798065014891
+    "contentHash": "c75ac411c0c5b5c38252a337c07aac2c258a16fa5ad8a7f32054994a9528fd00",
+    "checkedAt": 1798080844361
   },
   "27882461da13cea0": {
     "name": "Prismatic Evolutions products",
     "store": "GameStop",
     "url": "https://www.gamestop.com/search/?q=pokemon+prismatic+evolutions",
     "available": false,
-    "contentHash": "cbf034155d974343c0674e6d7c36eadc065fa76b712aa6ac47b0f585b42bb1dc",
-    "checkedAt": 1798065014891
+    "contentHash": "1ab08edc72e90d67229d6e312716a635d1ac6909f458a68b5bc38ac7ba226ca2",
+    "checkedAt": 1798080844361
   }
 }
